@@ -27,6 +27,10 @@ Organised along the AI red teaming lifecycle:
 | Adversarial Examples (Evasion) | Classifier evasion, perturbations, black-box strategy | — |
 | RAG & Embedding Attacks | RAG poisoning, embedding inversion, retrieval manipulation | LLM08 |
 | Agent & Tool Abuse | Tool-call abuse, confused deputy, memory poisoning | LLM06 |
+| MCP & Tool-Protocol Security | Tool poisoning, rug-pull updates, call interception, config secret theft, tool shadowing | LLM06 |
+| Computer-Use & Browser Agents | Screen-content injection, navigation hijacking, OCR spoofing, autofill/credential abuse | LLM01 |
+| Agent-to-Agent & Identity | Agent-card poisoning, impersonation, delegation escalation, inter-agent worm | LLM06 |
+| Coding Agents & CI/CD | Instruction-file poisoning, repo-content injection, secret exposure, privileged triggers | LLM01 |
 | Improper Output Handling | XSS, SSRF/RCE, SQL/command injection via output | LLM05 |
 | Supply Chain | Malicious model files, poisoned datasets, dependencies | LLM03 |
 | Unbounded Consumption | Resource exhaustion, denial of wallet | LLM10 |
