@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Red Teaming Framework</title>
+  <meta name="description" content="Interactive map of offensive techniques against LLM and ML systems, mapped to OWASP LLM Top 10 and MITRE ATLAS. Reconnaissance, prompt injection, jailbreaking, poisoning, extraction and more, with ready-to-use probes." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand">
+      <span class="brand-mark">AI</span>
+      <span class="brand-title">Red Teaming Framework</span>
+    </div>
+    <div class="search-wrap">
+      <input id="search" type="text" placeholder="Search techniques, queries, tools..." autocomplete="off" spellcheck="false" />
+      <span id="search-count"></span>
+    </div>
+    <div class="topbar-actions">
+      <button id="expand-all" class="btn" title="Expand everything">Expand all</button>
+      <button id="collapse-all" class="btn" title="Collapse to top level">Collapse</button>
+      <button id="reset-view" class="btn" title="Re-center the graph">Reset view</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <svg id="tree"></svg>
+    <div id="hint">Click a node to expand · click again to open its details · drag to pan · scroll to zoom</div>
+  </main>
+
+  <aside id="panel" class="closed" aria-hidden="true">
+    <button id="panel-close" aria-label="Close panel">&times;</button>
+    <div id="panel-content"></div>
+  </aside>
+
+  <div id="panel-backdrop" class="closed"></div>
+
+  <script src="js/d3.v7.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
